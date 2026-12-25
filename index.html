@@ -1,46 +1,27 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sunbeam Institute | Home</title>
-  <link rel="stylesheet" href="style.css">
+    <title>Counter Application</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="index.html">☀ SUNBEAM</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="courses.html">Courses</a>
-      <a href="admission.html">Admission</a>
-      <a href="contact.html">Contact</a>
-      <a class="button small" href="login.html">Login</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">LEARN TODAY. LEAD TOMORROW.</p>
-        <h1>Build your future<br>in technology.</h1>
-        <p>Learn in-demand IT skills with practical training and expert guidance at Sunbeam Institute.</p>
-        <a class="button" href="courses.html">Explore Courses</a>
-        <a class="button outline" href="admission.html">Apply Now</a>
-      </div>
-    </section>
+    <div class="container">
 
-    <section class="section">
-      <p class="eyebrow">WHY SUNBEAM</p>
-      <h2>Skills that move you forward</h2>
-      <div class="card-grid">
-        <article class="card"><h3>Hands-on Learning</h3><p>Practice your skills through projects and guided lab work.</p></article>
-        <article class="card"><h3>Expert Faculty</h3><p>Learn from instructors with real industry experience.</p></article>
-        <article class="card"><h3>Career Support</h3><p>Get guidance to help you prepare for your next career step.</p></article>
-      </div>
-    </section>
-  </main>
+        <h1>Counter Application</h1>
 
-  <footer>© 2026 Sunbeam Institute of Information Technology</footer>
+        <h2 id="count">0</h2>
+
+        <button onclick="decrement()">Decrement</button>
+
+        <button onclick="increment()">Increment</button>
+
+        <button onclick="reset()">Reset</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
